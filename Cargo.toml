@@ -1,0 +1,31 @@
+[package]
+name = "mpf"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Multi-path FEC link aggregator that combines multiple uplinks concurrently into one low-latency link"
+keywords = ["network", "bonding", "fec", "multipath", "raptorq"]
+categories = ["network-programming", "command-line-utilities"]
+
+[[bin]]
+name = "mpf"
+path = "src/main.rs"
+
+[dependencies]
+raptorq = "2.0.1"
+libc = "0.2"
+
+[workspace]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# GF(256) math in debug is 20-40x slower; always optimize the codec.
+[profile.dev.package.raptorq]
+opt-level = 3
+[profile.test.package.raptorq]
+opt-level = 3

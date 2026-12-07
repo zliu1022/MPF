@@ -1,0 +1,18 @@
+[Unit]
+Description=MPF Multi-Path FEC Link Aggregator (Client)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/mpf run --config /etc/mpf/client.conf
+# Configure the TUN IP and route after the interface appears:
+# ExecStartPost=/bin/sh -c 'for i in $(seq 1 50); do ip link show mpf0 >/dev/null 2>&1 && break; sleep 0.1; done; ip addr replace 10.99.0.2/30 dev mpf0'
+Restart=always
+RestartSec=2
+LimitNOFILE=65536
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
+
+[Install]
+WantedBy=multi-user.target

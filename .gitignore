@@ -1,0 +1,10 @@
+/target
+/dist
+/bench-results
+/conf/local/
+*.local.conf
+*.key
+*.lic
+*.pub
+*.log
+.DS_Store
