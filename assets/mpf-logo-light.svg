@@ -1,116 +1,102 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 541 162" width="541" height="162" role="img" aria-label="MPF — Multi-Path FEC for Every Router">
   <style>
     .letter-f {
-      animation: sweep-f 7.2s ease-in-out infinite;
+      animation: sweep-f 7.2s ease-in-out 1 forwards;
     }
     @keyframes sweep-f {
       0%, 12% { transform: translateX(0px); }
       25%, 27% { transform: translateX(224px); }
       39%, 41% { transform: translateX(80px); }
       53%, 55% { transform: translateX(224px); }
-      68%, 100% { transform: translateX(0px); }
+      75%, 100% { transform: translateX(120px); }
     }
-    .p1e { animation: k-p1e 7.2s ease-in-out infinite; }
+    .letter-mp {
+      animation: slide-mp 7.2s ease-in-out 1 forwards;
+    }
+    @keyframes slide-mp {
+      0%, 55% { transform: translateX(0px); }
+      75%, 100% { transform: translateX(120px); }
+    }
+    .p1e { animation: k-p1e 7.2s ease-in-out 1 forwards; }
     @keyframes k-p1e {
       0%, 17% { opacity: 1; transform: scale(1); fill: #DC2626; }
       18.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      21.5%, 90% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      92% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      93.5%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      21.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p1r1 { animation: k-p1r1 7.2s ease-in-out infinite; }
+    .p1r1 { animation: k-p1r1 7.2s ease-in-out 1 forwards; }
     @keyframes k-p1r1 {
       0%, 20% { opacity: 1; transform: scale(1); fill: #DC2626; }
       21.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      24.5%, 87% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      89% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      90.5%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      24.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p1r2 { animation: k-p1r2 7.2s ease-in-out infinite; }
+    .p1r2 { animation: k-p1r2 7.2s ease-in-out 1 forwards; }
     @keyframes k-p1r2 {
       0%, 23% { opacity: 1; transform: scale(1); fill: #DC2626; }
       24.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      27.5%, 92% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      94% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      95.5%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      27.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p2r2 { animation: k-p2r2 7.2s ease-in-out infinite; }
+    .p2r2 { animation: k-p2r2 7.2s ease-in-out 1 forwards; }
     @keyframes k-p2r2 {
       0%, 28% { opacity: 1; transform: scale(1); fill: #DC2626; }
       29.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      32.5%, 88% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      90% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      91.5%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      32.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p2r1 { animation: k-p2r1 7.2s ease-in-out infinite; }
+    .p2r1 { animation: k-p2r1 7.2s ease-in-out 1 forwards; }
     @keyframes k-p2r1 {
       0%, 32% { opacity: 1; transform: scale(1); fill: #DC2626; }
       33.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      36.5%, 91% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      93% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      94.5%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      36.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p2e { animation: k-p2e 7.2s ease-in-out infinite; }
+    .p2e { animation: k-p2e 7.2s ease-in-out 1 forwards; }
     @keyframes k-p2e {
       0%, 36% { opacity: 1; transform: scale(1); fill: #DC2626; }
       37.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      40.5%, 87.5% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      89.5% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      91.0%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      40.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p3e { animation: k-p3e 7.2s ease-in-out infinite; }
+    .p3e { animation: k-p3e 7.2s ease-in-out 1 forwards; }
     @keyframes k-p3e {
       0%, 42% { opacity: 1; transform: scale(1); fill: #DC2626; }
       43.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      46.5%, 91.5% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      93.5% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      95.0%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      46.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p3r1 { animation: k-p3r1 7.2s ease-in-out infinite; }
+    .p3r1 { animation: k-p3r1 7.2s ease-in-out 1 forwards; }
     @keyframes k-p3r1 {
       0%, 46% { opacity: 1; transform: scale(1); fill: #DC2626; }
       47.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      50.5%, 89% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      91% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      92.5%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      50.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p3r2 { animation: k-p3r2 7.2s ease-in-out infinite; }
+    .p3r2 { animation: k-p3r2 7.2s ease-in-out 1 forwards; }
     @keyframes k-p3r2 {
       0%, 50% { opacity: 1; transform: scale(1); fill: #DC2626; }
       51.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      54.5%, 88.5% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      90.5% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      92.0%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      54.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p4r2 { animation: k-p4r2 7.2s ease-in-out infinite; }
+    .p4r2 { animation: k-p4r2 7.2s ease-in-out 1 forwards; }
     @keyframes k-p4r2 {
       0%, 56% { opacity: 1; transform: scale(1); fill: #DC2626; }
       57.5% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      60.5%, 90.5% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      92.5% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      94.0%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      60.5%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p4r1 { animation: k-p4r1 7.2s ease-in-out infinite; }
+    .p4r1 { animation: k-p4r1 7.2s ease-in-out 1 forwards; }
     @keyframes k-p4r1 {
       0%, 58.5% { opacity: 1; transform: scale(1); fill: #DC2626; }
       60% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      63%, 92% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      94% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      95.5%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      63%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
-    .p4e { animation: k-p4e 7.2s ease-in-out infinite; }
+    .p4e { animation: k-p4e 7.2s ease-in-out 1 forwards; }
     @keyframes k-p4e {
       0%, 61.5% { opacity: 1; transform: scale(1); fill: #DC2626; }
       63% { opacity: 1; transform: scale(1.15); fill: #F87171; }
-      66%, 89.5% { opacity: 0; transform: scale(0); fill: #DC2626; }
-      91.5% { opacity: 1; transform: scale(1.08); fill: #DC2626; }
-      93.0%, 100% { opacity: 1; transform: scale(1); fill: #DC2626; }
+      66%, 100% { opacity: 0; transform: scale(0); fill: #DC2626; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .letter-f, .p1e, .p1r1, .p1r2, .p2r2, .p2r1, .p2e, .p3e, .p3r1, .p3r2, .p4r2, .p4r1, .p4e { animation: none; }
+      .letter-f, .letter-mp, .p1e, .p1r1, .p1r2, .p2r2, .p2r1, .p2e, .p3e, .p3r1, .p3r2, .p4r2, .p4r1, .p4e { animation: none; }
+      .letter-f, .letter-mp { transform: translateX(120px); }
+      .p1e, .p1r1, .p1r2, .p2r2, .p2r1, .p2e, .p3e, .p3r1, .p3r2, .p4r2, .p4r1, .p4e { display: none; }
     }
   </style>
 
+  <g class="letter-mp">
   <!-- M -->
   <rect x="24" y="18" width="13" height="13" rx="1.5" fill="#0F172A"/>
   <rect x="88" y="18" width="13" height="13" rx="1.5" fill="#0F172A"/>
@@ -146,6 +132,8 @@
   <rect x="120" y="82" width="13" height="13" rx="1.5" fill="#0F172A"/>
   <rect x="120" y="98" width="13" height="13" rx="1.5" fill="#0F172A"/>
   <rect x="120" y="114" width="13" height="13" rx="1.5" fill="#0F172A"/>
+
+  </g>
 
   <!-- err -->
   <rect class="p3e" x="344" y="50" width="13" height="13" rx="1.5" fill="#DC2626" style="transform-origin: 350.5px 56.5px; animation-delay: 0.02s;"/>
